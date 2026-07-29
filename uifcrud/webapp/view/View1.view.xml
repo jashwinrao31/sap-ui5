@@ -1,0 +1,29 @@
+<mvc:View
+    controllerName="uifcrud.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:smartList="sap.ui.comp.smartlist">
+
+    <Page title="Northwind Products">
+        <content>
+
+            <smartList:SmartList
+                id="productList"
+                entitySet="Products"
+                header="Products"
+                showRowCount="true"
+                enableAutoBinding="true">
+
+                <smartList:listItemTemplate>
+                    <StandardListItem
+                        title="{ProductName}"
+                        description="{QuantityPerUnit}"
+                        info="{UnitPrice}" />
+                </smartList:listItemTemplate>
+
+            </smartList:SmartList>
+
+        </content>
+    </Page>
+
+</mvc:View>

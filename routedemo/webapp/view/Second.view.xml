@@ -1,0 +1,7 @@
+<mvc:View controllerName="routedemo.controller.Second  "
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page3" title="{i18n>title}">
+    <Button id="__IDGenButton4" text="GotoFirstPage" press="gotoFirstView"></Button> 
+    </Page>
+</mvc:View>

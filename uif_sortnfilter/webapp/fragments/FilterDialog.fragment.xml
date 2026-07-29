@@ -1,0 +1,23 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+
+    <ViewSettingsDialog confirm="handleFilterDialogConfirm">
+
+        <filterItems>
+
+            <ViewSettingsFilterItem text="Employee Id" key="EmpId" multiSelect="false">
+
+                <items>
+
+                    <ViewSettingsItem text="Less than 1000" key="EmpId___LT___1000"/>
+
+                    <ViewSettingsItem text="Greater than 1000" key="EmpId___GT___1000"/>
+
+                </items>
+
+            </ViewSettingsFilterItem>
+
+        </filterItems>
+
+    </ViewSettingsDialog>
+
+</core:FragmentDefinition>

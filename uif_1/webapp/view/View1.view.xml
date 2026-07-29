@@ -1,0 +1,25 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="com.ltt.uif1.controller.View1" displayBlock="true">
+    <Page id="page" title="Hello World">
+        <content>
+             <VBox id="vboxDetails">
+
+                <Label id="EmployeeID" text="Employee ID:"/>
+
+                <Input type="Text" editable="false" id="txtEmpId" value="{empdetails>/ID}"/>
+
+                <Label id="EmployeeName" text="Employee Name:"/>
+
+                <Input type="Text" editable="false" id="txtEmpName" value="{empdetails>/Name}"/>
+
+                  <Label id="EmployeeDesc" text="Employee Desgn:"/>
+
+                <Input type="Text" editable="false" id="txtEmpDesc" value="{empdetails>/Desc}"/>
+
+                    <Label id="EmployeeSkill" text="Employee Skill:"/>
+
+                <Input type="Text" editable="false" id="txtEmpSkill" value="{empdetails>/Skill/1/SkillName}"/>
+
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

@@ -1,0 +1,35 @@
+
+
+<mvc:View
+    controllerName="loginpass.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    displayBlock="true"
+    xmlns="sap.m">
+    <Page id="page" showHeader="false">
+        <content>
+            <VBox class="sapUiLargeMargin">
+                <!-- Centered Page Title -->
+                <Title text="Login Page" width="100%" textAlign="Center" class="sapUiMediumMarginBottom" />
+                
+                <!-- Welcome Text -->
+                <Text text="Welcome,User" class="sapUiMediumMarginBottom" />
+                
+                <!-- Username Row -->
+                <HBox alignItems="Center" class="sapUiSmallMarginBottom">
+                    <Label text="UserName:" width="100px" textAlign="Right" class="sapUiSmallMarginEnd" />
+                    <Input id="idUsername" placeholder="Enter Username ..." width="350px" />
+                </HBox>
+                
+                <!-- Password and Buttons Row -->
+                <HBox alignItems="Center">
+                    <Label text="Password:" width="100px" textAlign="Right" class="sapUiSmallMarginEnd" />
+                    <Input id="idPassword" type="Password" placeholder="Enter password ..." width="200px" class="sapUiSmallMarginEnd" />
+                    
+                    <!-- Buttons -->
+                    <Button text="Logon" type="Emphasized" press=".onLogonPress" class="sapUiSmallMarginEnd" />
+                    <Button text="Reset" type="Emphasized" press=".onResetPress" />
+                </HBox>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

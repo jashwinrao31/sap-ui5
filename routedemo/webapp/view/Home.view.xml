@@ -1,0 +1,8 @@
+<mvc:View controllerName="routedemo.controller.Home"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <Button id="__IDGenButton1" text="Goto1stPage" press="gotoFirstView" class="sapUiTinyMarginEnd"></Button>
+    <Button id="__IDGenButton2" text="Goto2ndPage" press="gotoSecondView"></Button> 
+    </Page>
+</mvc:View>

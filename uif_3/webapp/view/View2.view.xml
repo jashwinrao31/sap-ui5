@@ -1,0 +1,35 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="com.ltt.uif2.controller.View2" displayBlock="true" xmlns:l="sap.ui.layout" xmlns:core="sap.ui.core">
+    <Page id="page" title="Hello World">
+        <content>
+        <!-- <List id="_IDGenList1" headerText="{Employee Details}" class="sapUiResponsiveMargin" width="auto" items="{empdetails>/Information}">
+
+<items>
+
+<ObjectListItem id="_IDGenObjectListItem1" press=".onItemSelected" type="Active" title="{empdetails>EmpID} {empdetails>EmpName}">
+
+<ObjectAttribute id="empskill" text="{empdetails>Skill}" />
+
+</ObjectListItem>
+
+</items>
+
+</List> -->
+             <List id="_IDGenList1" headerText="{Employee Details}" class="sapUiResponsiveMargin" width="auto" items="{empdetails>/Information}">
+
+<items>
+
+<ObjectListItem id="_IDGenObjectListItem1" press=".onItemSelected" type="Active" title="{empdetails>EmpID} {empdetails>EmpName}" number="{empdetails>tRating}" 
+
+numberState="{=${empdetails>tRating}>${empdetails>rThreshold}?'Success':'Warning'}">
+
+<ObjectAttribute id="empskill" text="{empdetails>Skill}" />
+
+
+</ObjectListItem>
+
+</items>
+
+</List>
+        </content>
+    </Page>
+</mvc:View>
